@@ -1,4 +1,4 @@
-## Hi there 👋
+
 # Hi, I'm Srushti Patil 👋
 
 ### AI & Data Science Engineering Student | Python Developer
